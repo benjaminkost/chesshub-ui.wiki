@@ -1,2 +1,4 @@
-- Chessboard: https://github.com/lichess-org/chessground?tab=GPL-3.0-1-ov-file
+- Chessboard: https://github.com/lichess-org/chessground
   - https://github.com/lichess-org/pgn-viewer
+  - https://github.com/react-chess/chessground
+  - https://codesandbox.io/examples/package/@react-chess/chessground 
