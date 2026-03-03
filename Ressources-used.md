@@ -1,0 +1,1 @@
+- Chessboard: https://github.com/lichess-org/chessground?tab=GPL-3.0-1-ov-file
