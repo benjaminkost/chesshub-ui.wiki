@@ -2,3 +2,4 @@
   - https://github.com/lichess-org/pgn-viewer
   - https://github.com/react-chess/chessground
   - https://codesandbox.io/examples/package/@react-chess/chessground 
+  - https://github.com/jhlywa/chess.js 
