@@ -1,5 +1,2 @@
-- Chessboard: https://github.com/lichess-org/chessground
-  - https://github.com/lichess-org/pgn-viewer
-  - https://github.com/react-chess/chessground, https://github.com/ruilisi/react-chessground
-  - https://codesandbox.io/examples/package/@react-chess/chessground 
-  - https://github.com/jhlywa/chess.js 
+- [Chessboard](https://github.com/lichess-org/chessground)
+- [Chess Logic](https://github.com/jhlywa/chess.js)
