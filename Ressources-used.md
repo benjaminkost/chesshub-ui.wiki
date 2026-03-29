@@ -6,3 +6,4 @@
 - React components with [MUI](https://mui.com/) -> based on [Google Material Design](https://m3.material.io/)
 - [Google Fonts](https://fonts.google.com/)
 - [Coolors](https://coolors.co/)
+- [Color Wheel](https://color.adobe.com/create/color-wheel)
