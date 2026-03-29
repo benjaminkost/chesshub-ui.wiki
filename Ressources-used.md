@@ -7,3 +7,5 @@
 - [Google Fonts](https://fonts.google.com/)
 - [Coolors](https://coolors.co/)
 - [Color Wheel](https://color.adobe.com/create/color-wheel)
+# Automations
+- [n8n workflow for Github Bug Report](https://n8n.chesshub.app/workflows)
